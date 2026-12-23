@@ -7,7 +7,7 @@
 <meta name="description" content="Arvind Gauns builds computer models of crops and ecosystems, and uses satellite and drone data to feed and test them. Read about the work or download a CV.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23c9184f' d='M0 0h32v32H0z'/%3E%3Cpath d='M22 0C22 12 9 16 11 32' fill='none' stroke='%23073763' stroke-width='8'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,10 +35,20 @@
 
 <main id="main">
 
-<section class="band places" aria-label="Where I have worked and studied">
-  <!-- To swap a name for a logo, save the file in assets/logos/ and replace the <span> with an <img>. -->
-  <div><h2>Worked at</h2><ul><li><img src="assets/logos/mahyco.png" alt="Mahyco"></li><li><img src="assets/logos/mpi-biogeochemistry.png" alt="Max Planck Institute for Biogeochemistry"></li><li><img src="assets/logos/ghent-university.svg" alt="Ghent University"></li><li class="named"><img src="assets/logos/school-clipart.svg" alt=""><span>RCPR School of Agriculture</span></li><li><img src="assets/logos/tcs.svg" alt="Tata Consultancy Services"></li></ul></div>
-  <div><h2>Studied at</h2><ul><li><img src="assets/logos/twente-itc.png" alt="ITC, University of Twente"></li><li class="named"><img src="assets/logos/tnau.png" alt=""><span>Tamil Nadu Agricultural University</span></li><li class="named"><img src="assets/logos/konkan-krishi-vidyapeeth.jpg" alt=""><span>Konkan Krishi Vidyapeeth, Dapoli</span></li></ul></div>
+<section class="places" aria-label="Where I have worked and studied">
+  <div class="cap"><h2>Where I have worked and studied</h2><p>Pick a logo to see what I did there.</p><button type="button" id="pause" hidden>Pause</button></div>
+  <div class="marquee" id="marquee">
+    <ul>
+      <li><a href="#job-mahyco" aria-label="Mahyco: crop modeller and project lead"><img src="assets/logos/mahyco.png" alt=""></a></li>
+      <li><a href="#job-mpi" aria-label="Max Planck Institute for Biogeochemistry: researcher"><img src="assets/logos/mpi-biogeochemistry.png" alt=""></a></li>
+      <li><a href="#job-ghent" aria-label="Ghent University: research fellow"><img src="assets/logos/ghent-university.svg" alt=""></a></li>
+      <li><a href="#job-rcpr" aria-label="RCPR School of Agriculture: lecturer and diploma coordinator"><img src="assets/logos/school-clipart.svg" alt=""><span>RCPR School of<br>Agriculture</span></a></li>
+      <li><a href="#job-tcs" aria-label="Tata Consultancy Services: research intern"><img src="assets/logos/tcs.svg" alt=""></a></li>
+      <li><a href="#education" data-degree="msc" aria-label="ITC, University of Twente: MSc"><img src="assets/logos/twente-itc.png" alt=""></a></li>
+      <li><a href="#education" data-degree="mtech" aria-label="Tamil Nadu Agricultural University: MTech"><img src="assets/logos/tnau.png" alt=""><span>Tamil Nadu<br>Agricultural<br>University</span></a></li>
+      <li><a href="#education" data-degree="btech" aria-label="Konkan Krishi Vidyapeeth, Dapoli: BTech"><img src="assets/logos/konkan-krishi-vidyapeeth.jpg" alt=""><span>Konkan Krishi<br>Vidyapeeth, Dapoli</span></a></li>
+    </ul>
+  </div>
 </section>
 
 <section class="band" id="what">
@@ -103,21 +113,21 @@
   </ul>
 
   <ul class="jobs">
-    <li class="job"><div><div class="logo"><img src="assets/logos/mahyco.png" alt="Mahyco"></div><h3>Crop modeller and project lead</h3><p>Mahyco Private Limited, India</p></div>
+    <li class="job" id="job-mahyco"><div><div class="logo"><img src="assets/logos/mahyco.png" alt="Mahyco"></div><h3>Crop modeller and project lead</h3><p>Mahyco Private Limited, India</p></div>
       <div class="about"><ul>
         <li>Leading a project that turns weather forecast output into yield estimates that support operational decisions.</li>
         <li>Developing model components that bring remote sensing data into crop simulation models.</li>
       </ul></div></li>
-    <li class="job"><div><div class="logo"><img src="assets/logos/mpi-biogeochemistry.png" alt="Max Planck Institute for Biogeochemistry"></div><h3>Researcher, satellite time series and validation</h3><p>Max Planck Institute for Biogeochemistry, Jena, Germany</p></div>
+    <li class="job" id="job-mpi"><div><div class="logo"><img src="assets/logos/mpi-biogeochemistry.png" alt="Max Planck Institute for Biogeochemistry"></div><h3>Researcher, satellite time series and validation</h3><p>Max Planck Institute for Biogeochemistry, Jena, Germany</p></div>
       <div class="about"><p>I extended the QUINCY ecosystem model and tested it against real measurements. <a href="#modelling">Read about the modelling work</a>.</p></div></li>
-    <li class="job"><div><div class="logo"><img src="assets/logos/ghent-university.svg" alt="Ghent University"></div><h3>Research fellow, drone product validation</h3><p>UAV Research Centre, Ghent University, Belgium</p></div>
+    <li class="job" id="job-ghent"><div><div class="logo"><img src="assets/logos/ghent-university.svg" alt="Ghent University"></div><h3>Research fellow, drone product validation</h3><p>UAV Research Centre, Ghent University, Belgium</p></div>
       <div class="about"><ul>
         <li>Designed and ran field campaigns to check drone-derived spectral products against measurements on the ground.</li>
         <li>Combined hyperspectral and RGB drone imagery with field data, satellite imagery and weather reanalysis in Python and R.</li>
       </ul></div></li>
-    <li class="job"><div><div class="logo"><img src="assets/logos/school-clipart.svg" alt=""></div><h3>Lecturer and diploma coordinator</h3><p>RCPR School of Agriculture Community College, Ponda, Goa</p></div>
+    <li class="job" id="job-rcpr"><div><div class="logo"><img src="assets/logos/school-clipart.svg" alt=""></div><h3>Lecturer and diploma coordinator</h3><p>RCPR School of Agriculture Community College, Ponda, Goa</p></div>
       <div class="about"><p>I taught agriculture, engineering, GIS and remote sensing, coordinated the diploma programme, and learned to explain satellite data to people who are not specialists.</p></div></li>
-    <li class="job"><div><div class="logo"><img src="assets/logos/tcs.svg" alt="Tata Consultancy Services"></div><h3>Research intern, change detection</h3><p>Tata Consultancy Services Innovation Labs, Mumbai</p></div>
+    <li class="job" id="job-tcs"><div><div class="logo"><img src="assets/logos/tcs.svg" alt="Tata Consultancy Services"></div><h3>Research intern, change detection</h3><p>Tata Consultancy Services Innovation Labs, Mumbai</p></div>
       <div class="about"><p>I used satellite images taken over time to find out where land was changing and where crops were under stress.</p></div></li>
   </ul>
 </section>
@@ -240,6 +250,38 @@
   });
   addEventListener('resize', () => show(now));
   show(now);
+  // a college logo in the moving line opens its degree here
+  document.getElementById('marquee').addEventListener('click', e => {
+    const a = e.target.closest('[data-degree]');
+    if (a) show(tabs.findIndex(t => t.id === 'tab-' + a.dataset.degree));
+  });
+}
+{
+  // Logos: repeat the list until it fills the screen, then loop it without a seam
+  const box = document.getElementById('marquee'), first = box.querySelector('ul'), pause = document.getElementById('pause');
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const fill = () => {
+    box.querySelectorAll('ul + ul').forEach(u => u.remove());
+    box.classList.toggle('on', !still.matches);
+    pause.hidden = still.matches;
+    if (still.matches) return;
+    const width = first.getBoundingClientRect().width;
+    for (let n = Math.ceil(box.clientWidth / width); n > 0; n--) {
+      const copy = first.cloneNode(true);
+      copy.setAttribute('aria-hidden', 'true');
+      copy.querySelectorAll('a').forEach(a => a.tabIndex = -1);
+      box.append(copy);
+    }
+    box.style.setProperty('--time', width / 45 + 's');
+  };
+  pause.addEventListener('click', () => {
+    pause.textContent = box.classList.toggle('stop') ? 'Play' : 'Pause';
+  });
+  box.addEventListener('focusout', () => box.scrollLeft = 0);
+  still.addEventListener('change', fill);
+  addEventListener('resize', fill);
+  addEventListener('load', fill);
+  fill();
 }
 </script>
 </body>

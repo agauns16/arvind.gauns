@@ -43,16 +43,26 @@ nav a:hover{text-decoration:underline}
 figcaption{position:absolute;inset:auto 0 0;background:#073763;color:#fff;padding:12px 18px;font-size:15px;line-height:1.45;z-index:3}
 
 /* logos */
-.places{display:grid;gap:26px;padding-block:32px;border-bottom:1px solid var(--line)}
-.places>div{width:100%}
-.places h2{font-size:17px;letter-spacing:0;font-weight:700;margin-bottom:10px}
-.places ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
-.places li,.logo{display:grid;place-items:center;background:#fff;color:#0b2138;border:1px solid #cdd6de;border-radius:4px}
-.places li{height:96px;padding:12px 14px;text-align:center;font-size:15px;font-weight:600;line-height:1.3}
-.places img,.logo img{display:block;max-width:100%;height:auto;object-fit:contain}
-.places img{max-height:70px}
-.places .named{grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;font-size:14px}
-.places .named img{max-height:66px;max-width:74px}
+.places{padding-block:22px;border-bottom:1px solid var(--line)}
+.cap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;max-width:1240px;width:calc(100% - 2*max(5vw,20px));margin:0 auto 12px}
+.cap h2{font-size:17px;letter-spacing:0;font-weight:700;margin:0}
+.cap p{font-size:15px;color:var(--soft)}
+.cap button{margin-left:auto;min-height:44px;padding:0 14px;font:inherit;font-size:15px;color:inherit;background:none;border:1px solid var(--line);border-radius:4px;cursor:pointer}
+.marquee{display:flex;overflow-x:auto}
+.marquee.on{overflow:hidden}
+.marquee ul{display:flex;flex:none;gap:12px;padding-right:12px}
+.marquee.on ul{animation:slide var(--time,40s) linear infinite}
+.marquee:hover ul,.marquee:focus-within ul,.marquee.stop ul{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-100%)}}
+.marquee a,.logo{display:grid;place-items:center;background:#fff;color:#0b2138;border:1px solid #cdd6de;border-radius:4px}
+.marquee a{grid-auto-flow:column;gap:10px;height:72px;padding:8px 16px;font-size:14px;font-weight:600;line-height:1.25;text-decoration:none}
+.marquee a:hover{border-color:#c9184f;box-shadow:inset 0 0 0 1px #c9184f}
+.marquee a:focus-visible{outline-offset:-4px}
+.marquee span{white-space:nowrap}
+.marquee img{display:block;width:auto;height:auto;max-height:52px;max-width:150px}
+.marquee img[src$="svg"]{height:52px}
+.job{scroll-margin-top:28px}
+.logo img{display:block;max-width:100%;object-fit:contain}
 .logo{width:max-content;max-width:100%;padding:8px 12px;margin-bottom:12px}
 .logo img{height:46px;width:auto;max-width:210px}
 .edu .logo img{height:92px}
@@ -60,7 +70,6 @@ figcaption{position:absolute;inset:auto 0 0;background:#073763;color:#fff;paddin
 /* what I do */
 .lead{font-size:20px;line-height:1.5}
 .lead::after{content:"";display:block;height:clamp(24px,3vw,40px)}
-p.lead{padding-right:max(0px,100% - 44em)}
 .big,.small{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 32px}
 .small{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(36px,4vw,56px)}
 .big svg,.small svg{display:block;width:100%;height:auto;border-radius:4px}
@@ -99,6 +108,7 @@ p.lead{padding-right:max(0px,100% - 44em)}
 .key{margin:-16px auto 24px;color:var(--soft)}
 
 .jobs{margin-top:clamp(40px,5vw,72px)}
+.job:target{background:var(--band);box-shadow:0 0 0 14px var(--band)}
 .jobs li.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:12px 40px;padding:30px 0;border-top:1px solid var(--line)}
 .job p{color:var(--soft);margin-top:4px}
 .job ul{display:grid;gap:10px;max-width:68ch}
@@ -168,7 +178,6 @@ footer .links a:first-child,footer .links a:hover{color:#a80f3e}
 footer .end{margin-top:48px;font-size:15px}
 
 @media(max-width:860px){
-  .places ul{grid-template-columns:repeat(3,minmax(0,1fr))}
   .hero{grid-template-columns:minmax(0,1fr);min-height:0}
   .intro{gap:32px;padding-inline:max(5vw,20px)}
   .scene{min-height:0;height:min(110vw,560px)}
@@ -184,10 +193,6 @@ footer .end{margin-top:48px;font-size:15px}
   .swap .from{clip-path:polygon(0 18px,50% 0,100% 18px,100% 100%,0 100%);padding:28px 14px 14px}
 }
 @media(max-width:640px){
-  .places ul{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .places li{padding:10px;height:auto;min-height:96px}
-  .places .named{height:auto;min-height:96px;grid-template-columns:minmax(0,1fr);gap:6px;text-align:center}
-  .places .named img{max-height:52px}
   .panels article{grid-template-columns:minmax(0,1fr)}
   .tabs{gap:8px}
   .tabs button{padding:10px;font-size:14px}
