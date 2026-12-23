@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Arvind Gauns</title>
+<meta name="claude:search" content="Personal website and portfolio of Arvind Gauns, a GIS and remote sensing specialist. Shows updates, a career timeline, publications, education, skills and contact links. Opens with an illustrated river landscape and a slider between natural colour and near-infrared.">
+<meta name="description" content="Arvind Gauns is a GIS and remote sensing specialist working on crop modelling, satellite time series and the validation of Earth observation products.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23c9184f' d='M0 0h32v32H0z'/%3E%3Cpath d='M22 0C22 12 9 16 11 32' fill='none' stroke='%23073763' stroke-width='8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="intro">
+    <nav aria-label="Main">
+      <a href="#updates">Updates</a><a href="#work">Work</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+    <div>
+      <h1>Arvind Gauns</h1>
+      <p>I work in GIS and remote sensing. At the moment I lead a crop modelling project at Mahyco that turns weather forecasts and satellite data into crop yield estimates.</p>
+      <p>Before that I spent three years at the Max Planck Institute for Biogeochemistry in Jena, testing how well models and satellites describe living and dying vegetation.</p>
+      <div class="links"><a href="mailto:agauns@gmail.com">Email me</a><a href="https://www.linkedin.com/in/agauns/">LinkedIn</a></div>
+    </div>
+  </div>
+  <figure class="scene" id="scene">
+    <img src="assets/natural.jpg" alt="Illustrated aerial view of a river winding through green fields and forest">
+    <img class="ir" src="assets/infrared.jpg" alt="The same view in false colour: vegetation is bright pink and the river is dark blue">
+    <span class="tag l">Natural colour</span><span class="tag r">Near-infrared</span>
+    <input type="range" id="swipe" min="0" max="100" value="50" step="0.5" aria-label="Slide between natural colour and near-infrared">
+    <figcaption>Healthy leaves reflect near-infrared light strongly, so they glow pink here while bare soil turns pale and water goes dark. Drag to compare. Illustrated scene, not a real place.</figcaption>
+  </figure>
+</header>
+
+<main id="main">
+
+<section class="band updates" id="updates">
+  <h2>Updates</h2>
+  <!-- To add an update, copy one <li> block, paste it at the top of this list and edit it. Newest first. -->
+  <ul class="log">
+    <li><time datetime="2026-12">December 2026</time><div><h3>Started this website</h3><p>A place to keep track of what I am working on.</p></div></li>
+    <li><time datetime="2026-06">June 2026</time><div><h3>Joined Mahyco as crop modeller and project lead</h3><p>The project applies numerical weather forecasting models to crop yield estimation.</p></div></li>
+    <li><time datetime="2026-03">March 2026</time><div><h3>Finished at the Max Planck Institute for Biogeochemistry</h3><p>A paper on green and senescent leaf dynamics in semi-arid grasslands is in preparation.</p></div></li>
+  </ul>
+</section>
+
+<section class="band" id="work">
+  <h2>Work and study since 2013</h2>
+  <p class="key">Filled bars are jobs, outlined bars are degrees.</p>
+  <ul class="chart">
+      <li><span>BTech, Dapoli</span><div class="track"><i class="s" style="left:0.6%;width:29.6%"></i></div><small>Aug 2013 to Jul 2017</small></li>
+      <li><span>TCS Innovation Labs, Mumbai</span><div class="track"><i class="w" style="left:25.9%;width:3.1%"></i></div><small>Jan to May 2017</small></li>
+      <li><span>RCPR School of Agriculture, Goa</span><div class="track"><i class="w" style="left:29.6%;width:7.4%"></i></div><small>Jul 2017 to Jun 2018</small></li>
+      <li><span>MTech, Coimbatore</span><div class="track"><i class="s" style="left:37.7%;width:21.0%"></i></div><small>Aug 2018 to May 2021</small></li>
+      <li><span>MSc, University of Twente</span><div class="track"><i class="s" style="left:52.5%;width:14.8%"></i></div><small>Aug 2020 to Jul 2022</small></li>
+      <li><span>Ghent University, Belgium</span><div class="track"><i class="w" style="left:63.0%;width:3.1%"></i></div><small>Jan to May 2022</small></li>
+      <li><span>Max Planck Institute, Jena</span><div class="track"><i class="w" style="left:71.0%;width:23.5%"></i></div><small>Feb 2023 to Mar 2026</small></li>
+      <li><span>Mahyco, India</span><div class="track"><i class="w" style="left:95.7%;width:4.3%"></i></div><small>Jun 2026 to now</small></li>
+  </ul>
+
+  <ul class="jobs">
+    <li class="job"><div><h3>Crop modeller and project lead</h3><p>Mahyco Private Limited, India</p></div>
+      <ul>
+        <li>Leading a project that turns weather forecast output into yield estimates that support operational decisions.</li>
+        <li>Developing model components that bring remote sensing data into crop simulation models.</li>
+        <li>Planning deliverables and explaining results, assumptions and limits to technical and non-technical colleagues.</li>
+      </ul></li>
+    <li class="job"><div><h3>Researcher, satellite time series and validation</h3><p>Max Planck Institute for Biogeochemistry, Jena, Germany</p></div>
+      <ul>
+        <li>Extended the QUINCY terrestrial biosphere model with the senSCOPE radiative transfer model, changing its Fortran source so it can represent mixed green and senescent vegetation.</li>
+        <li>Validated simulated carbon and water fluxes (GPP, NEE, albedo, ET) against independent eddy covariance measurements.</li>
+        <li>Quantified uncertainty in ecosystem productivity across ensemble simulations on high-performance computers.</li>
+      </ul></li>
+    <li class="job"><div><h3>Research fellow, drone product validation</h3><p>UAV Research Centre, Ghent University, Belgium</p></div>
+      <ul>
+        <li>Designed and ran field campaigns to check drone-derived spectral products against measurements on the ground.</li>
+        <li>Combined hyperspectral and RGB drone imagery with field data, satellite imagery and weather reanalysis in Python and R.</li>
+      </ul></li>
+    <li class="job"><div><h3>Lecturer and diploma coordinator</h3><p>RCPR School of Agriculture Community College, Ponda, Goa</p></div>
+      <ul>
+        <li>Taught agriculture, engineering, GIS and remote sensing, and coordinated the diploma programme.</li>
+      </ul></li>
+    <li class="job"><div><h3>Research intern, change detection</h3><p>Tata Consultancy Services Innovation Labs, Mumbai</p></div>
+      <ul>
+        <li>Processed satellite time series to detect land cover change and vegetation stress across farming regions, with automated pipelines checked against ground data.</li>
+      </ul></li>
+  </ul>
+</section>
+
+<section class="band research" id="research">
+  <h2>Publications</h2>
+  <ul class="pubs">
+    <li><b>In prep.</b><div><h3>Modelling green and senescent leaf dynamics in terrestrial ecosystem models to study litter dynamics in semi-arid grasslands</h3><p>Gauns et al.</p></div></li>
+    <li><b>2024</b><div><h3>Analysing seasonal effects on SIF through atmospherically corrected band-shape fitting in Douglas fir forests</h3><p>Gauns et al. Proc. RAQRS 2024.</p></div></li>
+    <li><b>2021</b><div><h3>Geospatial approach for assessment of groundwater quality</h3><p>Gauns et al. Natural hazard.</p></div></li>
+    <li><b>2020</b><div><h3>GIS-based assessment of groundwater quality for drinking and irrigation by Water Quality Index</h3><p>Gauns et al. Int. J. Curr. Microbiol. App. Sci. 9(3): 2361–2370.</p></div></li>
+    <li><b>2018</b><div><h3>Evaluating Sentinel-2 and Tetracam RGB+3 for multi-temporal detection of thrips on capsicum</h3><p>Mohite, Gauns et al. Proc. SPIE 10664.</p></div></li>
+  </ul>
+</section>
+
+<section class="band" id="skills">
+  <div class="two">
+    <div>
+      <h2>Skills</h2>
+      <dl>
+        <div><dt>GIS and spatial analysis</dt><dd>QGIS, ArcGIS, ENVI, eCognition, Google Earth Engine, land cover mapping, drone hyperspectral and RGB surveys</dd></div>
+        <div><dt>Satellite time series</dt><dd>Sentinel-1, 2 and 5P, MODIS, Landsat, change detection, phenology, atmospheric correction, cloud masking and gap-filling</dd></div>
+        <div><dt>Programming</dt><dd>Python, R, MATLAB, Fortran, Git, high-performance computing</dd></div>
+        <div><dt>Statistics and validation</dt><dd>Uncertainty quantification, spatial sampling design, error propagation, geostatistics, accuracy assessment</dd></div>
+        <div><dt>Project management</dt><dd>Google Project Management Professional Certificate (Coursera)</dd></div>
+        <div><dt>Languages</dt><dd>Konkani (native), English (fluent), Hindi, Marathi, German (A1)</dd></div>
+      </dl>
+    </div>
+    <div>
+      <h2>Education</h2>
+      <ul>
+        <li><h3>MSc, Geo-Information Science and Earth Observation</h3><p>University of Twente, Faculty of ITC, Netherlands. Thesis on retrieving solar-induced chlorophyll fluorescence from a tower-based hyperspectral system over a Douglas fir forest, validated against satellite and modelled data.</p></li>
+        <li><h3>MTech, Agricultural Engineering (Soil and Water Conservation)</h3><p>Tamil Nadu Agricultural University, Coimbatore. Environmental statistics, spatial sampling design and geostatistics.</p></li>
+        <li><h3>BTech, Agricultural Engineering</h3><p>Dr Balasaheb Sawant Konkan Krishi Vidyapeeth, Dapoli. Field measurement design and data quality control.</p></li>
+      </ul>
+    </div>
+    <div class="awards">
+      <h2>Awards</h2>
+      <ul>
+        <li><h3>ITC Excellence Scholarship</h3><p>2020 to 2022</p></li>
+        <li><h3>Government of Goa Agricultural Engineering Sponsorship</h3><p>2013 to 2017 and 2018 to 2021</p></li>
+        <li><h3>Second place, GeoforAll Pitch Your Research</h3><p>2022</p></li>
+        <li><h3>Part-Time Board Member of the Year</h3><p>2022</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band" id="contact">
+  <h2>Get in touch</h2>
+  <p>Write to me about crop modelling, satellite data or GIS work at agauns@gmail.com.</p>
+  <div class="links"><a href="mailto:agauns@gmail.com">Email me</a><a href="https://www.linkedin.com/in/agauns/">LinkedIn</a></div>
+  <p class="end">Arvind Gauns, 2026</p>
+</footer>
+
+<script>
+{
+  const scene = document.getElementById('scene'), swipe = document.getElementById('swipe');
+  const move = () => {
+    // keep the dividing line under the centre of the 46px handle
+    const v = swipe.value / 100;
+    scene.style.setProperty('--x', `calc(${v * 100}% + ${23 - v * 46}px)`);
+  };
+  swipe.addEventListener('input', move);
+  move();
+}
+</script>
+</body>
+</html>
