@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>Arvind Gauns</title>
-<meta name="claude:search" content="Personal website and portfolio of Arvind Gauns, a GIS and remote sensing specialist. Explains the work in plain language, with updates, a career timeline, publications, education, skills, and short and detailed CV downloads. Opens with an illustrated river landscape and a slider between natural colour and near-infrared.">
-<meta name="description" content="Arvind Gauns uses satellite images, drones and computer models to understand crops, forests and water. Read about the work or download a CV.">
+<meta name="claude:search" content="Personal website and portfolio of Arvind Gauns, a GIS and remote sensing specialist. Explains the work in plain language, with an illustrated section on earth system modelling, updates, a career timeline, publications, open code repositories, education, skills, and short and detailed CV downloads. Opens with an illustrated river landscape and a slider between natural colour and near-infrared.">
+<meta name="description" content="Arvind Gauns builds computer models of crops and ecosystems, and uses satellite and drone data to feed and test them. Read about the work or download a CV.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23c9184f' d='M0 0h32v32H0z'/%3E%3Cpath d='M22 0C22 12 9 16 11 32' fill='none' stroke='%23073763' stroke-width='8'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
@@ -15,12 +15,12 @@
 <header class="hero">
   <div class="intro">
     <nav aria-label="Main">
-      <a href="#what">What I do</a><a href="#updates">Updates</a><a href="#work">Work</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <a href="#modelling">Modelling</a><a href="#updates">Updates</a><a href="#work">Work</a><a href="#research">Research</a><a href="#code">Code</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
     </nav>
     <div>
       <h1>Arvind Gauns</h1>
-      <p>I use satellite images, drones and computer models to understand how crops, forests and water are doing.</p>
-      <p>Right now I lead a project at the seed company Mahyco that turns weather forecasts and satellite data into estimates of how much a crop will yield.</p>
+      <p>I build computer models of crops and ecosystems, and use satellite and drone images to feed and test them.</p>
+      <p>Right now I lead a crop modelling project at the seed company Mahyco. Before that I spent three years at the Max Planck Institute for Biogeochemistry, extending a model of the living land surface.</p>
       <div class="links"><a href="#contact">Get my CV</a><a href="mailto:agauns@gmail.com">Email me</a><a href="https://www.linkedin.com/in/agauns/">LinkedIn</a></div>
     </div>
   </div>
@@ -37,12 +37,30 @@
 
 <section class="band" id="what">
   <h2>What I do</h2>
-  <p class="lead">My field is called remote sensing: learning about the ground without standing on it. Satellites pass over the same places again and again, and each image holds clues about plants, soil and water. My job is to turn those images into answers people can use, and to be honest about how sure we can be.</p>
+  <p class="lead">I work where two fields meet. Remote sensing shows what the land looks like from above. Modelling explains why it looks that way, and what may happen next.</p>
   <ul class="topics">
-    <li><div class="crop a" role="img" aria-label="Illustrated crop fields seen from above"></div><h3>Estimating harvests</h3><p>A crop model is a computer simulation of a growing field. I feed it weather forecasts and satellite observations so that it can estimate the yield before harvest, while there is still time to make decisions.</p></li>
-    <li><div class="crop b" role="img" aria-label="Illustrated forest in near-infrared"></div><h3>Reading plant health</h3><p>Leaves change how they reflect light as they grow, suffer stress and die back. In Germany I worked on helping a global vegetation model tell green leaves from dying ones, which matters for how much carbon and water plants exchange with the air.</p></li>
-    <li><div class="crop c" role="img" aria-label="Illustrated river in natural colour"></div><h3>Mapping land and water</h3><p>With mapping software, known as GIS, I combine measurements from many places into one picture. I have used it to assess whether groundwater is fit for drinking and irrigation, and to track how land cover changes.</p></li>
-    <li><div class="crop d" role="img" aria-label="Close view of illustrated fields and houses"></div><h3>Checking the results</h3><p>A map is only useful if you know how far to trust it. I compare satellite, drone and model results with measurements taken on the ground, and work out how large the errors could be.</p></li>
+    <li><div class="crop a" role="img" aria-label="Illustrated crop fields seen from above"></div><h3>Estimating harvests</h3><p>A crop model simulates a growing field. I combine it with weather forecasts and satellite data to estimate the yield before harvest.</p></li>
+    <li><div class="crop b" role="img" aria-label="Illustrated forest in near-infrared"></div><h3>Reading plant health</h3><p>Leaves reflect light differently as they grow, suffer stress and die back. Satellites and drones can pick up those changes.</p></li>
+    <li><div class="crop c" role="img" aria-label="Illustrated river in natural colour"></div><h3>Mapping land and water</h3><p>With GIS, or mapping software, I have assessed whether groundwater suits drinking and irrigation, and tracked how land cover changes.</p></li>
+    <li><div class="crop d" role="img" aria-label="Close view of illustrated fields and houses"></div><h3>Checking the results</h3><p>I compare satellite, drone and model results with measurements on the ground, and work out how far to trust them.</p></li>
+  </ul>
+</section>
+
+<section class="band model" id="modelling">
+  <h2>Earth system modelling</h2>
+  <p class="lead">Much of my research has gone into QUINCY, a computer model of how carbon, water and nutrients move between plants, soil and air. I spent three years at the Max Planck Institute for Biogeochemistry extending it, so that it could handle grasslands where living and dead leaves stand side by side.</p>
+  <div class="couple">
+    <figure><svg viewBox="0 0 600 350" role="img" aria-label="Illustration of sunlight reaching a grassland where green and dry blades stand side by side, with some light reflected back up"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d3e6"/><stop offset="1" stop-color="#f7ecd0"/></linearGradient></defs><path fill="url(#sky)" d="M0 0h600v350H0z"/><circle cx="70" cy="62" r="34" fill="#fff6d6"/><circle cx="70" cy="62" r="25" fill="#ffcf4a"/><path fill="#d9a441" d="M25 304Q31 202 71 142Q42 202 36 304z"/><path fill="#b9813a" d="M46 304Q40 223 9 175Q48 223 54 304z"/><path fill="#e8c06a" d="M57 304Q58 212 67 157Q65 212 64 304z"/><path fill="#d9a441" d="M70 304Q69 200 66 138Q80 200 82 304z"/><path fill="#e8c06a" d="M82 304Q75 227 42 182Q87 227 94 304z"/><path fill="#e8c06a" d="M111 304Q106 226 84 180Q115 226 120 304z"/><path fill="#7bb556" d="M122 304Q128 224 168 178Q139 224 133 304z"/><path fill="#1f6239" d="M137 304Q132 226 108 180Q139 226 144 304z"/><path fill="#1f6239" d="M162 304Q164 210 184 154Q172 210 169 304z"/><path fill="#2f7d46" d="M176 304Q176 220 180 171Q187 220 187 304z"/><path fill="#7bb556" d="M184 304Q182 196 176 133Q192 196 194 304z"/><path fill="#4c9a4f" d="M203 304Q197 231 166 189Q205 231 211 304z"/><path fill="#1f6239" d="M215 304Q214 201 216 141Q224 201 225 304z"/><path fill="#2f7d46" d="M241 304Q245 204 274 145Q257 204 253 304z"/><path fill="#e8c06a" d="M253 304Q253 224 259 177Q262 224 262 304z"/><path fill="#e8c06a" d="M268 304Q266 212 255 157Q275 212 277 304z"/><path fill="#d9a441" d="M292 304Q289 205 279 147Q299 205 302 304z"/><path fill="#b9813a" d="M296 304Q289 197 258 135Q301 197 307 304z"/><path fill="#d9a441" d="M324 304Q318 216 289 165Q330 216 336 304z"/><path fill="#e8c06a" d="M341 304Q348 224 390 178Q358 224 351 304z"/><path fill="#c99a55" d="M356 304Q355 228 354 184Q363 228 364 304z"/><path fill="#c99a55" d="M364 304Q369 195 403 130Q382 195 377 304z"/><path fill="#e8c06a" d="M393 304Q390 220 377 171Q400 220 403 304z"/><path fill="#b9813a" d="M394 304Q390 212 371 158Q403 212 407 304z"/><path fill="#2f7d46" d="M413 304Q414 213 423 159Q424 213 423 304z"/><path fill="#1f6239" d="M439 304Q441 206 460 148Q453 206 450 304z"/><path fill="#1f6239" d="M451 304Q448 201 436 140Q461 201 464 304z"/><path fill="#1f6239" d="M476 304Q480 225 513 179Q490 225 485 304z"/><path fill="#1f6239" d="M481 304Q481 221 487 173Q492 221 492 304z"/><path fill="#4c9a4f" d="M499 304Q503 204 534 146Q512 204 508 304z"/><path fill="#4c9a4f" d="M523 304Q530 195 570 131Q540 195 534 304z"/><path fill="#7bb556" d="M530 304Q527 200 514 139Q535 200 538 304z"/><path fill="#b9813a" d="M545 304Q547 210 565 155Q557 210 555 304z"/><path fill="#4c9a4f" d="M570 304Q569 226 570 180Q580 226 581 304z"/><path fill="#e8c06a" d="M28 304Q34 221 79 173Q47 221 41 304z"/><path fill="#d9a441" d="M36 304Q31 241 10 205Q39 241 44 304z"/><path fill="#b9813a" d="M61 304Q55 224 26 177Q63 224 69 304z"/><path fill="#b9813a" d="M72 304Q71 243 68 208Q79 243 80 304z"/><path fill="#1f6239" d="M108 304Q105 242 94 206Q115 242 118 304z"/><path fill="#1f6239" d="M126 304Q130 236 160 196Q141 236 137 304z"/><path fill="#4c9a4f" d="M137 304Q136 238 139 199Q145 238 145 304z"/><path fill="#4c9a4f" d="M158 304Q151 212 116 159Q159 212 166 304z"/><path fill="#7bb556" d="M169 304Q168 229 169 185Q181 229 182 304z"/><path fill="#1f6239" d="M187 304Q194 238 236 200Q206 238 200 304z"/><path fill="#1f6239" d="M214 304Q208 244 176 210Q220 244 227 304z"/><path fill="#7bb556" d="M229 304Q224 233 200 192Q235 233 240 304z"/><path fill="#1f6239" d="M244 304Q242 250 239 219Q252 250 254 304z"/><path fill="#b9813a" d="M261 304Q261 255 266 227Q273 255 273 304z"/><path fill="#d9a441" d="M281 304Q283 233 300 192Q294 233 292 304z"/><path fill="#d9a441" d="M295 304Q298 243 319 207Q309 243 306 304z"/><path fill="#b9813a" d="M324 304Q325 220 336 170Q332 220 331 304z"/><path fill="#c99a55" d="M344 304Q346 251 365 221Q354 251 352 304z"/><path fill="#c99a55" d="M365 304Q368 228 390 184Q379 228 376 304z"/><path fill="#b9813a" d="M385 304Q388 233 407 192Q399 233 396 304z"/><path fill="#b9813a" d="M396 304Q389 242 356 206Q401 242 408 304z"/><path fill="#7bb556" d="M419 304Q414 241 393 205Q425 241 430 304z"/><path fill="#4c9a4f" d="M445 304Q446 235 453 196Q453 235 452 304z"/><path fill="#7bb556" d="M450 304Q456 253 495 225Q465 253 459 304z"/><path fill="#4c9a4f" d="M480 304Q474 222 445 174Q486 222 492 304z"/><path fill="#7bb556" d="M492 304Q497 251 534 221Q510 251 505 304z"/><path fill="#2f7d46" d="M503 304Q498 236 477 197Q509 236 513 304z"/><path fill="#d9a441" d="M529 304Q526 220 514 170Q537 220 540 304z"/><path fill="#c99a55" d="M552 304Q551 250 550 219Q560 250 561 304z"/><path fill="#e8c06a" d="M565 304Q559 238 530 200Q570 238 576 304z"/><path fill="#e8c06a" d="M27 304Q33 264 73 243Q43 264 37 304z"/><path fill="#e8c06a" d="M42 304Q46 266 70 245Q56 266 52 304z"/><path fill="#d9a441" d="M77 304Q75 258 70 233Q83 258 84 304z"/><path fill="#7bb556" d="M95 304Q89 250 61 220Q97 250 103 304z"/><path fill="#d9a441" d="M105 304Q103 257 95 231Q115 257 117 304z"/><path fill="#4c9a4f" d="M135 304Q141 244 180 209Q150 244 144 304z"/><path fill="#7bb556" d="M161 304Q161 241 165 205Q169 241 170 304z"/><path fill="#7bb556" d="M174 304Q175 263 189 240Q185 263 183 304z"/><path fill="#1f6239" d="M195 304Q192 262 182 239Q203 262 206 304z"/><path fill="#2f7d46" d="M220 304Q224 254 247 226Q233 254 230 304z"/><path fill="#1f6239" d="M230 304Q230 268 235 248Q242 268 242 304z"/><path fill="#c99a55" d="M252 304Q254 242 268 207Q263 242 262 304z"/><path fill="#c99a55" d="M282 304Q276 251 249 221Q289 251 295 304z"/><path fill="#e8c06a" d="M299 304Q294 265 272 243Q303 265 308 304z"/><path fill="#d9a441" d="M318 304Q321 262 345 239Q330 262 327 304z"/><path fill="#b9813a" d="M354 304Q360 258 399 232Q368 258 362 304z"/><path fill="#d9a441" d="M367 304Q362 248 340 216Q370 248 375 304z"/><path fill="#b9813a" d="M393 304Q399 252 436 223Q410 252 404 304z"/><path fill="#4c9a4f" d="M407 304Q414 273 457 256Q423 273 417 304z"/><path fill="#1f6239" d="M427 304Q429 274 443 257Q440 274 439 304z"/><path fill="#1f6239" d="M447 304Q446 246 443 213Q453 246 455 304z"/><path fill="#7bb556" d="M489 304Q493 266 520 246Q501 266 496 304z"/><path fill="#1f6239" d="M491 304Q490 273 486 257Q497 273 499 304z"/><path fill="#4c9a4f" d="M527 304Q532 251 568 222Q545 251 540 304z"/><path fill="#1f6239" d="M537 304Q537 260 544 236Q545 260 545 304z"/><path fill="#e8c06a" d="M572 304Q567 239 544 201Q575 239 579 304z"/><path fill="#5a3b28" d="M0 303h600v47H0z"/><path fill="#472d1e" d="M0 330q150-14 300 0t300-2v22H0z"/><ellipse cx="374" cy="306" rx="11" ry="4" fill="#8a5a2f"/><ellipse cx="342" cy="305" rx="12" ry="4" fill="#c08c4c"/><ellipse cx="12" cy="309" rx="13" ry="4" fill="#a8743a"/><ellipse cx="332" cy="303" rx="11" ry="4" fill="#8a5a2f"/><ellipse cx="488" cy="304" rx="9" ry="4" fill="#a8743a"/><ellipse cx="283" cy="309" rx="14" ry="4" fill="#c08c4c"/><ellipse cx="398" cy="304" rx="11" ry="4" fill="#a8743a"/><ellipse cx="33" cy="303" rx="10" ry="4" fill="#8a5a2f"/><ellipse cx="527" cy="302" rx="13" ry="4" fill="#8a5a2f"/><ellipse cx="449" cy="307" rx="14" ry="4" fill="#c08c4c"/><ellipse cx="560" cy="302" rx="8" ry="4" fill="#a8743a"/><ellipse cx="487" cy="308" rx="15" ry="4" fill="#c08c4c"/><ellipse cx="33" cy="306" rx="9" ry="4" fill="#8a5a2f"/><ellipse cx="337" cy="305" rx="10" ry="4" fill="#a8743a"/><ellipse cx="160" cy="308" rx="10" ry="4" fill="#a8743a"/><ellipse cx="325" cy="309" rx="8" ry="4" fill="#a8743a"/><ellipse cx="35" cy="302" rx="11" ry="4" fill="#8a5a2f"/><ellipse cx="565" cy="308" rx="10" ry="4" fill="#8a5a2f"/><ellipse cx="79" cy="303" rx="11" ry="4" fill="#a8743a"/><ellipse cx="350" cy="310" rx="13" ry="4" fill="#a8743a"/><ellipse cx="163" cy="308" rx="12" ry="4" fill="#a8743a"/><ellipse cx="268" cy="311" rx="14" ry="4" fill="#a8743a"/><ellipse cx="202" cy="306" rx="10" ry="4" fill="#c08c4c"/><ellipse cx="261" cy="306" rx="13" ry="4" fill="#a8743a"/><ellipse cx="319" cy="312" rx="12" ry="4" fill="#a8743a"/><ellipse cx="80" cy="310" rx="13" ry="4" fill="#a8743a"/><ellipse cx="582" cy="301" rx="12" ry="4" fill="#8a5a2f"/><ellipse cx="421" cy="305" rx="11" ry="4" fill="#a8743a"/><ellipse cx="168" cy="303" rx="12" ry="4" fill="#8a5a2f"/><ellipse cx="456" cy="310" rx="11" ry="4" fill="#a8743a"/><ellipse cx="485" cy="308" rx="14" ry="4" fill="#a8743a"/><ellipse cx="370" cy="305" rx="9" ry="4" fill="#a8743a"/><ellipse cx="294" cy="301" rx="9" ry="4" fill="#a8743a"/><ellipse cx="450" cy="304" rx="14" ry="4" fill="#8a5a2f"/><path d="M118 78L250 161" stroke="#c9184f" stroke-width="6"/><path fill="#c9184f" d="M262 168L251 151 242 165z"/><path d="M316 150L400 68" stroke="#073763" stroke-width="6"/><path fill="#073763" d="M410 58L391 65 403 77z"/><g font-family="Schibsted Grotesk,sans-serif" font-size="25" font-weight="700"><text x="150" y="62" fill="#8f1038">Sunlight in</text><text x="424" y="52" fill="#073763">Reflected</text></g></svg><figcaption><b>senSCOPE follows the light</b>Dry leaves reflect and absorb sunlight differently from green ones. This model works out where the light goes in a mixed canopy.</figcaption></figure>
+    <ul class="swap" aria-label="What the two models exchange">
+      <li class="to"><b>Light absorbed</b><span>and how bright the surface is</span></li>
+      <li class="from"><b>State of the plants</b><span>leaf area, chlorophyll, share of green leaves</span></li>
+    </ul>
+    <figure><svg viewBox="0 0 600 350" role="img" aria-label="Four linked cycles: carbon, water, nitrogen and phosphorus"><path fill="#f7ecd0" d="M0 0h600v350H0z"/><g stroke="#0b2138" stroke-width="7"><path d="M190 92H410M190 258H410M190 92V258M410 92V258M190 92L410 258M410 92L190 258"/></g><g fill="#fff" font-family="Schibsted Grotesk,sans-serif" font-size="21" font-weight="700"><circle cx="190" cy="92" r="80" fill="#0b2138"/><path d="M127 67A68 68 0 0 1 243 50" fill="none" stroke="#fff" stroke-width="5"/><path fill="#fff" d="M249 40L253 65 233 54z"/><path d="M253 117A68 68 0 0 1 137 134" fill="none" stroke="#fff" stroke-width="5"/><path fill="#fff" d="M131 144L127 119 147 130z"/><text x="190" y="100" text-anchor="middle">Carbon</text><circle cx="410" cy="92" r="80" fill="#1c6fa8"/><path d="M347 67A68 68 0 0 1 463 50" fill="none" stroke="#fff" stroke-width="5"/><path fill="#fff" d="M469 40L473 65 453 54z"/><path d="M473 117A68 68 0 0 1 357 134" fill="none" stroke="#fff" stroke-width="5"/><path fill="#fff" d="M351 144L347 119 367 130z"/><text x="410" y="100" text-anchor="middle">Water</text><circle cx="190" cy="258" r="80" fill="#c9184f"/><path d="M127 233A68 68 0 0 1 243 216" fill="none" stroke="#fff" stroke-width="5"/><path fill="#fff" d="M249 206L253 231 233 220z"/><path d="M253 283A68 68 0 0 1 137 300" fill="none" stroke="#fff" stroke-width="5"/><path fill="#fff" d="M131 310L127 285 147 296z"/><text x="190" y="266" text-anchor="middle">Nitrogen</text><circle cx="410" cy="258" r="80" fill="#2f7d46"/><path d="M347 233A68 68 0 0 1 463 216" fill="none" stroke="#fff" stroke-width="5"/><path fill="#fff" d="M469 206L473 231 453 220z"/><path d="M473 283A68 68 0 0 1 357 300" fill="none" stroke="#fff" stroke-width="5"/><path fill="#fff" d="M351 310L347 285 367 296z"/><text x="410" y="266" text-anchor="middle">Phosphorus</text></g></svg><figcaption><b>QUINCY follows the growth</b>It uses that light to simulate photosynthesis and growth, with the carbon, water, nitrogen and phosphorus cycles linked together.</figcaption></figure>
+  </div>
+  <ul class="did">
+    <li><h3>Coupled the models</h3><p>I changed QUINCY’s Fortran source code and built the interfaces that let the two models exchange data as they run.</p></li>
+    <li><h3>Compared the options</h3><p>I set five ways of calculating light in a canopy side by side, from quick approximations to detailed spectral models.</p></li>
+    <li><h3>Tested the results</h3><p>I checked simulated carbon and water exchange against flux tower measurements, and ran ensembles to see how uncertainty carries through.</p></li>
   </ul>
 </section>
 
@@ -76,15 +94,9 @@
       <ul>
         <li>Leading a project that turns weather forecast output into yield estimates that support operational decisions.</li>
         <li>Developing model components that bring remote sensing data into crop simulation models.</li>
-        <li>Planning deliverables and explaining results, assumptions and limits to technical and non-technical colleagues.</li>
       </ul></div></li>
     <li class="job"><div><h3>Researcher, satellite time series and validation</h3><p>Max Planck Institute for Biogeochemistry, Jena, Germany</p></div>
-      <div class="about"><p>Computer models of the world’s vegetation help scientists study the climate. I worked on making one of them treat ageing plants more realistically, then tested it against real measurements.</p>
-      <ul>
-        <li>Extended the QUINCY terrestrial biosphere model with the senSCOPE radiative transfer model, changing its Fortran source so it can represent mixed green and senescent vegetation.</li>
-        <li>Validated simulated carbon and water fluxes against independent eddy covariance measurements.</li>
-        <li>Quantified uncertainty in ecosystem productivity across ensemble simulations on high-performance computers.</li>
-      </ul></div></li>
+      <div class="about"><p>I extended the QUINCY ecosystem model and tested it against real measurements. <a href="#modelling">Read about the modelling work</a>.</p></div></li>
     <li class="job"><div><h3>Research fellow, drone product validation</h3><p>UAV Research Centre, Ghent University, Belgium</p></div>
       <div class="about"><p>Drones can map a field in great detail. I checked whether what they record matches what is really on the ground.</p>
       <ul>
@@ -92,15 +104,9 @@
         <li>Combined hyperspectral and RGB drone imagery with field data, satellite imagery and weather reanalysis in Python and R.</li>
       </ul></div></li>
     <li class="job"><div><h3>Lecturer and diploma coordinator</h3><p>RCPR School of Agriculture Community College, Ponda, Goa</p></div>
-      <div class="about"><p>I taught at a college in Goa and learned to explain maps and satellite data, and their limits, to people who are not specialists.</p>
-      <ul>
-        <li>Taught agriculture, engineering, GIS and remote sensing, and coordinated the diploma programme.</li>
-      </ul></div></li>
+      <div class="about"><p>I taught agriculture, engineering, GIS and remote sensing, coordinated the diploma programme, and learned to explain satellite data to people who are not specialists.</p></div></li>
     <li class="job"><div><h3>Research intern, change detection</h3><p>Tata Consultancy Services Innovation Labs, Mumbai</p></div>
-      <div class="about"><p>I used satellite images taken over time to find out where land was changing and where crops were under stress.</p>
-      <ul>
-        <li>Processed satellite time series to detect land cover change and vegetation stress across farming regions, with automated pipelines checked against ground data.</li>
-      </ul></div></li>
+      <div class="about"><p>I used satellite images taken over time to find out where land was changing and where crops were under stress.</p></div></li>
   </ul>
 </section>
 
@@ -116,11 +122,24 @@
   </ul>
 </section>
 
+<section class="band code" id="code">
+  <h2>Open code</h2>
+  <p class="lead">Code I share openly, for anyone to read and learn from.</p>
+  <!-- To add a repository, copy one <li> block, then change the link, title, description and language. -->
+  <ul class="repos">
+    <li><a href="https://github.com/agauns16/Data_Science_Masters"><h3>Data science notebooks</h3><p>Python exercises from a data science course, added step by step.</p><small>Python, Jupyter notebooks</small><em>View on GitHub</em></a></li>
+    <li><a href="https://github.com/agauns16/DS_Bootcamp_WPS_2026"><h3>SQL challenges</h3><p>Solutions to database challenges from a 2026 data science bootcamp.</p><small>SQL</small><em>View on GitHub</em></a></li>
+    <li><a href="https://github.com/agauns16/arvind.gauns"><h3>This website</h3><p>The source of the page you are reading.</p><small>HTML, CSS</small><em>View on GitHub</em></a></li>
+  </ul>
+  <p class="all"><a href="https://github.com/agauns16?tab=repositories">See all my repositories on GitHub</a></p>
+</section>
+
 <section class="band" id="skills">
   <div class="two">
     <div>
       <h2>Skills</h2>
       <dl>
+        <div><dt>Modelling</dt><dd>QUINCY, senSCOPE, mSCOPE, crop simulation models, model coupling, ensemble simulations, validation against flux towers</dd></div>
         <div><dt>GIS and spatial analysis</dt><dd>QGIS, ArcGIS, ENVI, eCognition, Google Earth Engine, land cover mapping, drone hyperspectral and RGB surveys</dd></div>
         <div><dt>Satellite time series</dt><dd>Sentinel-1, 2 and 5P, MODIS, Landsat, change detection, phenology, atmospheric correction, cloud masking and gap-filling</dd></div>
         <div><dt>Programming</dt><dd>Python, R, MATLAB, Fortran, Git, high-performance computing</dd></div>

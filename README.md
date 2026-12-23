@@ -3,6 +3,7 @@
 Plain HTML and CSS, with no build step. GitHub Pages serves these files as they are.
 
 - `index.html` holds all the text. To post an update, copy one `<li>` block under "Updates", paste it at the top of the list and edit it.
+- To list another repository, copy one `<li>` block under "Open code" in `index.html` and edit it.
 - `style.css` holds the design.
 - `cv/` holds the short and detailed CVs offered as downloads. Replace a PDF under the same name to update it.
 - `assets/` holds the two illustrations and the font.
