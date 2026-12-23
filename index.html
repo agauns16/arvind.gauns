@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>Arvind Gauns</title>
-<meta name="claude:search" content="Personal website and portfolio of Arvind Gauns, a GIS and remote sensing specialist. Shows updates, a career timeline, publications, education, skills and contact links. Opens with an illustrated river landscape and a slider between natural colour and near-infrared.">
-<meta name="description" content="Arvind Gauns is a GIS and remote sensing specialist working on crop modelling, satellite time series and the validation of Earth observation products.">
+<meta name="claude:search" content="Personal website and portfolio of Arvind Gauns, a GIS and remote sensing specialist. Explains the work in plain language, with updates, a career timeline, publications, education, skills, and short and detailed CV downloads. Opens with an illustrated river landscape and a slider between natural colour and near-infrared.">
+<meta name="description" content="Arvind Gauns uses satellite images, drones and computer models to understand crops, forests and water. Read about the work or download a CV.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23c9184f' d='M0 0h32v32H0z'/%3E%3Cpath d='M22 0C22 12 9 16 11 32' fill='none' stroke='%23073763' stroke-width='8'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
@@ -15,13 +15,13 @@
 <header class="hero">
   <div class="intro">
     <nav aria-label="Main">
-      <a href="#updates">Updates</a><a href="#work">Work</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <a href="#what">What I do</a><a href="#updates">Updates</a><a href="#work">Work</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
     </nav>
     <div>
       <h1>Arvind Gauns</h1>
-      <p>I work in GIS and remote sensing. At the moment I lead a crop modelling project at Mahyco that turns weather forecasts and satellite data into crop yield estimates.</p>
-      <p>Before that I spent three years at the Max Planck Institute for Biogeochemistry in Jena, testing how well models and satellites describe living and dying vegetation.</p>
-      <div class="links"><a href="mailto:agauns@gmail.com">Email me</a><a href="https://www.linkedin.com/in/agauns/">LinkedIn</a></div>
+      <p>I use satellite images, drones and computer models to understand how crops, forests and water are doing.</p>
+      <p>Right now I lead a project at the seed company Mahyco that turns weather forecasts and satellite data into estimates of how much a crop will yield.</p>
+      <div class="links"><a href="#contact">Get my CV</a><a href="mailto:agauns@gmail.com">Email me</a><a href="https://www.linkedin.com/in/agauns/">LinkedIn</a></div>
     </div>
   </div>
   <figure class="scene" id="scene">
@@ -29,19 +29,30 @@
     <img class="ir" src="assets/infrared.jpg" alt="The same view in false colour: vegetation is bright pink and the river is dark blue">
     <span class="tag l">Natural colour</span><span class="tag r">Near-infrared</span>
     <input type="range" id="swipe" min="0" max="100" value="50" step="0.5" aria-label="Slide between natural colour and near-infrared">
-    <figcaption>Healthy leaves reflect near-infrared light strongly, so they glow pink here while bare soil turns pale and water goes dark. Drag to compare. Illustrated scene, not a real place.</figcaption>
+    <figcaption>Drag to see fields the way a satellite can. Healthy leaves reflect a lot of near-infrared light, which our eyes miss, so here they show up pink. Bare soil turns pale and water goes dark. Illustrated scene, not a real place.</figcaption>
   </figure>
 </header>
 
 <main id="main">
 
+<section class="band" id="what">
+  <h2>What I do</h2>
+  <p class="lead">My field is called remote sensing: learning about the ground without standing on it. Satellites pass over the same places again and again, and each image holds clues about plants, soil and water. My job is to turn those images into answers people can use, and to be honest about how sure we can be.</p>
+  <ul class="topics">
+    <li><div class="crop a" role="img" aria-label="Illustrated crop fields seen from above"></div><h3>Estimating harvests</h3><p>A crop model is a computer simulation of a growing field. I feed it weather forecasts and satellite observations so that it can estimate the yield before harvest, while there is still time to make decisions.</p></li>
+    <li><div class="crop b" role="img" aria-label="Illustrated forest in near-infrared"></div><h3>Reading plant health</h3><p>Leaves change how they reflect light as they grow, suffer stress and die back. In Germany I worked on helping a global vegetation model tell green leaves from dying ones, which matters for how much carbon and water plants exchange with the air.</p></li>
+    <li><div class="crop c" role="img" aria-label="Illustrated river in natural colour"></div><h3>Mapping land and water</h3><p>With mapping software, known as GIS, I combine measurements from many places into one picture. I have used it to assess whether groundwater is fit for drinking and irrigation, and to track how land cover changes.</p></li>
+    <li><div class="crop d" role="img" aria-label="Close view of illustrated fields and houses"></div><h3>Checking the results</h3><p>A map is only useful if you know how far to trust it. I compare satellite, drone and model results with measurements taken on the ground, and work out how large the errors could be.</p></li>
+  </ul>
+</section>
+
 <section class="band updates" id="updates">
   <h2>Updates</h2>
   <!-- To add an update, copy one <li> block, paste it at the top of this list and edit it. Newest first. -->
   <ul class="log">
-    <li><time datetime="2026-12">December 2026</time><div><h3>Started this website</h3><p>A place to keep track of what I am working on.</p></div></li>
-    <li><time datetime="2026-06">June 2026</time><div><h3>Joined Mahyco as crop modeller and project lead</h3><p>The project applies numerical weather forecasting models to crop yield estimation.</p></div></li>
-    <li><time datetime="2026-03">March 2026</time><div><h3>Finished at the Max Planck Institute for Biogeochemistry</h3><p>A paper on green and senescent leaf dynamics in semi-arid grasslands is in preparation.</p></div></li>
+    <li><time datetime="2026-12">December 2026</time><div><h3>Started this website</h3><p>I will use this page to share what I am working on, in plain language where I can.</p></div></li>
+    <li><time datetime="2026-06">June 2026</time><div><h3>Joined Mahyco as crop modeller and project lead</h3><p>I moved from research into industry to lead a project that uses weather forecasting models to estimate crop yields.</p></div></li>
+    <li><time datetime="2026-03">March 2026</time><div><h3>Finished at the Max Planck Institute for Biogeochemistry</h3><p>I spent three years there. A paper on how green and dying leaves behave in dry grasslands is in preparation.</p></div></li>
   </ul>
 </section>
 
@@ -61,41 +72,47 @@
 
   <ul class="jobs">
     <li class="job"><div><h3>Crop modeller and project lead</h3><p>Mahyco Private Limited, India</p></div>
+      <div class="about"><p>I lead a project that helps people plan around a crop before it is harvested.</p>
       <ul>
         <li>Leading a project that turns weather forecast output into yield estimates that support operational decisions.</li>
         <li>Developing model components that bring remote sensing data into crop simulation models.</li>
         <li>Planning deliverables and explaining results, assumptions and limits to technical and non-technical colleagues.</li>
-      </ul></li>
+      </ul></div></li>
     <li class="job"><div><h3>Researcher, satellite time series and validation</h3><p>Max Planck Institute for Biogeochemistry, Jena, Germany</p></div>
+      <div class="about"><p>Computer models of the world’s vegetation help scientists study the climate. I worked on making one of them treat ageing plants more realistically, then tested it against real measurements.</p>
       <ul>
         <li>Extended the QUINCY terrestrial biosphere model with the senSCOPE radiative transfer model, changing its Fortran source so it can represent mixed green and senescent vegetation.</li>
-        <li>Validated simulated carbon and water fluxes (GPP, NEE, albedo, ET) against independent eddy covariance measurements.</li>
+        <li>Validated simulated carbon and water fluxes against independent eddy covariance measurements.</li>
         <li>Quantified uncertainty in ecosystem productivity across ensemble simulations on high-performance computers.</li>
-      </ul></li>
+      </ul></div></li>
     <li class="job"><div><h3>Research fellow, drone product validation</h3><p>UAV Research Centre, Ghent University, Belgium</p></div>
+      <div class="about"><p>Drones can map a field in great detail. I checked whether what they record matches what is really on the ground.</p>
       <ul>
         <li>Designed and ran field campaigns to check drone-derived spectral products against measurements on the ground.</li>
         <li>Combined hyperspectral and RGB drone imagery with field data, satellite imagery and weather reanalysis in Python and R.</li>
-      </ul></li>
+      </ul></div></li>
     <li class="job"><div><h3>Lecturer and diploma coordinator</h3><p>RCPR School of Agriculture Community College, Ponda, Goa</p></div>
+      <div class="about"><p>I taught at a college in Goa and learned to explain maps and satellite data, and their limits, to people who are not specialists.</p>
       <ul>
         <li>Taught agriculture, engineering, GIS and remote sensing, and coordinated the diploma programme.</li>
-      </ul></li>
+      </ul></div></li>
     <li class="job"><div><h3>Research intern, change detection</h3><p>Tata Consultancy Services Innovation Labs, Mumbai</p></div>
+      <div class="about"><p>I used satellite images taken over time to find out where land was changing and where crops were under stress.</p>
       <ul>
         <li>Processed satellite time series to detect land cover change and vegetation stress across farming regions, with automated pipelines checked against ground data.</li>
-      </ul></li>
+      </ul></div></li>
   </ul>
 </section>
 
 <section class="band research" id="research">
   <h2>Publications</h2>
+  <p class="lead">Papers I have written or contributed to, each with a short note on what it is about.</p>
   <ul class="pubs">
-    <li><b>In prep.</b><div><h3>Modelling green and senescent leaf dynamics in terrestrial ecosystem models to study litter dynamics in semi-arid grasslands</h3><p>Gauns et al.</p></div></li>
-    <li><b>2024</b><div><h3>Analysing seasonal effects on SIF through atmospherically corrected band-shape fitting in Douglas fir forests</h3><p>Gauns et al. Proc. RAQRS 2024.</p></div></li>
-    <li><b>2021</b><div><h3>Geospatial approach for assessment of groundwater quality</h3><p>Gauns et al. Natural hazard.</p></div></li>
-    <li><b>2020</b><div><h3>GIS-based assessment of groundwater quality for drinking and irrigation by Water Quality Index</h3><p>Gauns et al. Int. J. Curr. Microbiol. App. Sci. 9(3): 2361–2370.</p></div></li>
-    <li><b>2018</b><div><h3>Evaluating Sentinel-2 and Tetracam RGB+3 for multi-temporal detection of thrips on capsicum</h3><p>Mohite, Gauns et al. Proc. SPIE 10664.</p></div></li>
+    <li><b>In prep.</b><div><h3>Modelling green and senescent leaf dynamics in terrestrial ecosystem models to study litter dynamics in semi-arid grasslands</h3><p class="plain">How grasses in dry regions turn from green to dead leaf litter, and how to represent that in computer models.</p><p>Gauns et al.</p></div></li>
+    <li><b>2024</b><div><h3>Analysing seasonal effects on SIF through atmospherically corrected band-shape fitting in Douglas fir forests</h3><p class="plain">Plants give off a very faint glow as they photosynthesise. This work measures it over a fir forest through the seasons.</p><p>Gauns et al. Proc. RAQRS 2024.</p></div></li>
+    <li><b>2021</b><div><h3>Geospatial approach for assessment of groundwater quality</h3><p class="plain">Using maps to assess the quality of water below ground.</p><p>Gauns et al. Natural hazard.</p></div></li>
+    <li><b>2020</b><div><h3>GIS-based assessment of groundwater quality for drinking and irrigation by Water Quality Index</h3><p class="plain">Combining water measurements into a single score that shows where groundwater suits drinking and farming.</p><p>Gauns et al. Int. J. Curr. Microbiol. App. Sci. 9(3): 2361–2370.</p></div></li>
+    <li><b>2018</b><div><h3>Evaluating Sentinel-2 and Tetracam RGB+3 for multi-temporal detection of thrips on capsicum</h3><p class="plain">Testing whether satellite and camera images can reveal thrips, tiny insects that damage pepper plants.</p><p>Mohite, Gauns et al. Proc. SPIE 10664.</p></div></li>
   </ul>
 </section>
 
@@ -134,8 +151,12 @@
 </main>
 
 <footer class="band" id="contact">
-  <h2>Get in touch</h2>
-  <p>Write to me about crop modelling, satellite data or GIS work at agauns@gmail.com.</p>
+  <h2>Get my CV, or get in touch</h2>
+  <div class="cvs">
+    <a href="cv/Arvind-Gauns-CV-short.pdf" download><b>Short CV</b><span>One page with the essentials</span><em>Download PDF</em></a>
+    <a href="cv/Arvind-Gauns-CV-detailed.pdf" download><b>Detailed CV</b><span>Every role, degree, skill and publication</span><em>Download PDF</em></a>
+  </div>
+  <p>Questions about crop modelling, satellite data or mapping are welcome, whether or not you work in the field. Write to me at agauns@gmail.com.</p>
   <div class="links"><a href="mailto:agauns@gmail.com">Email me</a><a href="https://www.linkedin.com/in/agauns/">LinkedIn</a></div>
   <p class="end">Arvind Gauns, 2026</p>
 </footer>
