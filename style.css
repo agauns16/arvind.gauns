@@ -145,8 +145,15 @@ figcaption{position:absolute;inset:auto 0 0;background:#073763;color:#fff;paddin
 .sub{margin:clamp(28px,4vw,48px) auto 16px;font-size:24px}
 .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 28px}
 .cards li{border-top:1px solid var(--line);padding-top:14px}
-.cards p,.member{color:var(--soft);margin-top:4px}
-.member{border-top:1px solid var(--line);padding-top:16px;margin-top:8px}
+.cards p{color:var(--soft);margin-top:4px}
+.lead-band{background:var(--band)}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(28px,4vw,56px)}
+.roles>li:first-child{grid-column:1/-1;border-bottom:1px solid var(--line);padding-bottom:32px}
+.roles .when{font-size:15px;margin:4px 0 10px}
+.roles ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:6px 28px;margin-bottom:12px;font-weight:600}
+.members{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,4vw,56px);margin-top:44px}
+.members li{padding:12px 0;border-top:1px solid var(--line)}
+.members ul{margin-top:12px}
 .projects{background:var(--band)}
 .filter{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
 .filter button{min-height:44px;padding:0 16px;font:inherit;font-size:16px;font-weight:600;color:var(--ink);background:none;border:1.5px solid var(--ink);border-radius:4px;cursor:pointer}
@@ -220,7 +227,7 @@ footer .end{margin-top:48px;font-size:15px}
   .tabs b{font-size:20px}
   nav{gap:0 14px;font-size:15px}
   .two,.log li,.jobs li.job,.pubs li{grid-template-columns:minmax(0,1fr)}
-  .awards ul,.cards,.more-projects,.big,.small,.cvs{grid-template-columns:minmax(0,1fr)}
+  .roles,.members,.awards ul,.cards,.more-projects,.big,.small,.cvs{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#land{transition:none}}
 
