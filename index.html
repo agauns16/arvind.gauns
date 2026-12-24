@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <title>Arvind Gauns</title>
-<meta name="claude:search" content="Personal website and portfolio of Arvind Gauns, a GIS and remote sensing specialist. Explains the work in plain language, with an illustrated section on earth system modelling, updates, a career timeline, an interactive illustrated education section, publications, open code repositories, skills, and short and detailed CV downloads. Opens with an illustrated river landscape and a slider between natural colour and near-infrared.">
+<meta name="claude:search" content="Personal website and portfolio of Arvind Gauns, a GIS and remote sensing specialist. Explains the work in plain language, with an illustrated section on earth system modelling, updates, a career timeline, an interactive illustrated education section, a filterable project list, publications, open code repositories, skills, and short and detailed CV downloads. Opens with an illustrated river landscape and a slider between natural colour and near-infrared.">
 <meta name="description" content="Arvind Gauns builds computer models of crops and ecosystems, and uses satellite and drone data to feed and test them. Read about the work or download a CV.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23c9184f' d='M0 0h32v32H0z'/%3E%3Cpath d='M22 0C22 12 9 16 11 32' fill='none' stroke='%23073763' stroke-width='8'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="hero">
-  <div class="intro">
     <nav aria-label="Main">
-      <a href="#modelling">Modelling</a><a href="#work">Work</a><a href="#research">Research</a><a href="#code">Code</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <a href="#modelling">Modelling</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#code">Code</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
     </nav>
+  <div class="intro">
     <div>
       <h1>Arvind Gauns</h1>
       <p>I build computer models of crops and ecosystems, and use satellite and drone images to feed and test them.</p>
@@ -140,6 +140,39 @@
   </ul>
 </section>
 
+<section class="band projects" id="projects">
+  <h2>Projects</h2>
+  <p class="lead">What I have worked on, from current research to study projects. Pick a theme to narrow the list.</p>
+  <div class="filter" role="group" aria-label="Filter projects by theme">
+    <button type="button" data-theme-key="all" aria-pressed="true">All <span>16</span></button>
+    <button type="button" data-theme-key="plants" aria-pressed="false">Crops and plants <span>6</span></button>
+    <button type="button" data-theme-key="water" aria-pressed="false">Water and climate <span>6</span></button>
+    <button type="button" data-theme-key="drones" aria-pressed="false">Drones <span>2</span></button>
+    <button type="button" data-theme-key="land" aria-pressed="false">Land and people <span>2</span></button>
+  </div>
+  <!-- To add a project, copy one <li> block and edit it. data-topic is plants, water, drones or land. The counts update by themselves. -->
+  <ul class="lead-projects">
+    <li data-topic="plants"><h3>Crop yield from weather forecasts</h3><p class="when">Mahyco, 2026 to now</p><p>Turning weather model output and satellite data into estimates of how much a crop will yield.</p><a href="#job-mahyco">See the job</a></li>
+    <li data-topic="plants"><h3>Green and dry leaves in QUINCY</h3><p class="when">Max Planck Institute, 2023 to 2026</p><p>Connecting an ecosystem model to a light model, so that grasslands with living and dead leaves are simulated together.</p><a href="#modelling">See how it works</a></li>
+    <li data-topic="plants"><h3>The faint glow of a fir forest</h3><p class="when">MSc thesis, University of Twente</p><p>Measuring the fluorescence of Douglas firs from a tower with a hyperspectral sensor.</p><a href="#education">See the degree</a></li>
+    <li data-topic="water"><h3>Groundwater quality and recharge</h3><p class="when">MTech thesis, Tamil Nadu Agricultural University</p><p>Using maps to assess the quality of water below ground and where it is likely to refill.</p><a href="https://doi.org/10.1007/s11069-023-05967-2">Read the paper</a></li>
+  </ul>
+  <ul class="more-projects">
+    <li data-topic="drones"><b>Thermal drone images compared with sensors on the ground</b><small>May 2022</small></li>
+    <li data-topic="drones"><b>Drone image processing compared with conventional multispectral processing</b><small>April 2022</small></li>
+    <li data-topic="plants"><b>Leaf area and crop growth stages from remote sensing</b><small>November 2021</small></li>
+    <li data-topic="water"><b>Rainfall deficit and soil moisture in the Twente region, 2015 to 2020</b><small>June 2021</small></li>
+    <li data-topic="water"><b>Groundwater model of a coastal aquifer</b><small>June 2021</small></li>
+    <li data-topic="land"><b>Erosion plan for the Noord-Holland coastline</b><small>March to April 2021</small></li>
+    <li data-topic="plants"><b>Plant fluorescence as a proxy for photosynthesis</b><small>January 2021</small></li>
+    <li data-topic="water"><b>Energy and water limits: the Budyko curve</b><small>January 2021</small></li>
+    <li data-topic="water"><b>Hydrological variables from Earth observation data</b><small>January 2021</small></li>
+    <li data-topic="land"><b>Access to healthcare in Kigali, Rwanda</b><small>November 2020</small></li>
+    <li data-topic="water"><b>Changing rainfall patterns in Trichy</b><small>August to December 2019</small></li>
+    <li data-topic="plants"><b>Hydroponic structures for growing crops</b><small>BTech thesis, 2017</small></li>
+  </ul>
+</section>
+
 <section class="band research" id="research">
   <h2>Publications</h2>
   <p class="lead">Papers I have written or contributed to, each with a short note on what it is about. There is also a list on <a href="https://scholar.google.co.in/citations?hl=en&amp;user=MetGiYAAAAAJ">Google Scholar</a>.</p>
@@ -153,21 +186,6 @@
     <li><b>2019</b><div><h3>Study on seasonal and annual rainfall changing patterns of Trichy district</h3><p class="plain">How rainfall has shifted between seasons and years in one district of Tamil Nadu.</p><p>Gauns et al. Proc. Doubling Farmers Income Through Scientific Approaches, AEC &amp; RI Kumulur, pp. 234–236.</p></div></li>
     <li><b>2018</b><div><h3>Evaluating Sentinel-2 and Tetracam RGB+3 for multi-temporal detection of thrips on capsicum</h3><p class="plain">Testing whether satellite and camera images can reveal thrips, tiny insects that damage pepper plants.</p><p>Mohite, Gauns et al. Proc. SPIE 10664.</p></div></li>
   </ul>
-  <details class="more"><summary>Study and research projects (11)</summary>
-    <ul>
-      <li>Thermal drone images compared with sensors on the ground<small>May 2022</small></li>
-      <li>Drone image processing compared with conventional multispectral processing<small>April 2022</small></li>
-      <li>Leaf area and crop growth stages from remote sensing<small>November 2021</small></li>
-      <li>Rainfall deficit and soil moisture in the Twente region, 2015 to 2020<small>June 2021</small></li>
-      <li>Groundwater model of a coastal aquifer<small>June 2021</small></li>
-      <li>Erosion plan for the Noord-Holland coastline<small>March to April 2021</small></li>
-      <li>Plant fluorescence (SIF) as a proxy for photosynthesis<small>January 2021</small></li>
-      <li>Energy and water limits: the Budyko curve<small>January 2021</small></li>
-      <li>Hydrological variables from Earth observation data<small>January 2021</small></li>
-      <li>Access to healthcare in Kigali, Rwanda<small>November 2020</small></li>
-      <li>Changing rainfall patterns in Trichy<small>August to December 2019</small></li>
-    </ul>
-  </details>
 </section>
 
 <section class="band code" id="code">
@@ -325,6 +343,21 @@
   addEventListener('resize', fill);
   addEventListener('load', fill);
   fill();
+}
+{
+  // Projects: show one theme at a time
+  const box = document.getElementById('projects'), items = [...box.querySelectorAll('[data-topic]')];
+  const buttons = [...box.querySelectorAll('[data-theme-key]')];
+  const match = (item, key) => key === 'all' || item.dataset.topic === key;
+  buttons.forEach(b => {
+    const key = b.dataset.themeKey;
+    b.querySelector('span').textContent = items.filter(i => match(i, key)).length;
+    b.addEventListener('click', () => {
+      buttons.forEach(o => o.setAttribute('aria-pressed', o === b));
+      items.forEach(i => i.hidden = !match(i, key));
+      box.querySelectorAll('ul').forEach(u => u.hidden = ![...u.children].some(i => !i.hidden));
+    });
+  });
 }
 </script>
 </body>
