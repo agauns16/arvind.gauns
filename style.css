@@ -141,6 +141,20 @@ figcaption{position:absolute;inset:auto 0 0;background:#073763;color:#fff;paddin
 .about{max-width:68ch;display:grid;gap:14px}
 .job .about>p{color:var(--ink);margin:0;font-size:18px}
 
+.sub{margin:clamp(28px,4vw,48px) auto 16px;font-size:24px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 28px}
+.cards li{border-top:1px solid var(--line);padding-top:14px}
+.cards p,.member{color:var(--soft);margin-top:4px}
+.member{border-top:1px solid var(--line);padding-top:16px;margin-top:8px}
+.more{border-top:1px solid var(--line);padding-top:8px}
+.more summary{min-height:44px;display:flex;align-items:center;gap:10px;font-size:20px;font-weight:700;cursor:pointer;list-style:none}
+.more summary::-webkit-details-marker{display:none}
+.more summary::before{content:"+";font-size:28px;line-height:1;width:18px;color:var(--pink)}
+.more[open] summary::before{content:"\2212"}
+.more ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.more li{padding:12px 0;border-top:1px solid var(--line)}
+.more small{display:block}
+
 .research{background:var(--river);color:#fff;--line:#34608b;--soft:#bfd3e6;--pink:#ff8fb1}
 .pubs li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,10fr);gap:4px 32px;padding:20px 0;border-top:1px solid var(--line)}
 .pubs b{font-size:22px;color:var(--pink)}
@@ -183,7 +197,7 @@ footer .end{margin-top:48px;font-size:15px}
   .scene{min-height:0;height:min(110vw,560px)}
   .chart li{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0}
   .track{grid-column:1/-1;grid-row:2;height:18px}
-  .awards ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .awards ul,.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:860px){
   .couple,.did{grid-template-columns:minmax(0,1fr)}
@@ -199,7 +213,7 @@ footer .end{margin-top:48px;font-size:15px}
   .tabs b{font-size:20px}
   nav{gap:0 14px;font-size:15px}
   .two,.log li,.jobs li.job,.pubs li{grid-template-columns:minmax(0,1fr)}
-  .awards ul,.big,.small,.cvs{grid-template-columns:minmax(0,1fr)}
+  .awards ul,.cards,.more ul,.big,.small,.cvs{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#land{transition:none}}
 
