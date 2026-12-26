@@ -122,17 +122,18 @@ figcaption{position:absolute;inset:auto 0 0;background:#073763;color:#fff;paddin
 
 /* how each step feeds the forecasting work */
 .path{background:var(--band)}
-.steps{grid-template-columns:repeat(5,minmax(150px,1fr)) minmax(240px,1.75fr);gap:0}
+.steps{grid-template-columns:minmax(240px,1.75fr) repeat(5,minmax(150px,1fr));gap:0}
 .steps li{position:relative;scroll-snap-align:start}
 .steps a{display:grid;gap:3px;padding-right:18px;text-decoration:none;line-height:1.4;font-size:16px}
 .steps li:last-child a{padding-right:0}
 .steps svg{display:block;width:100%;height:150px;border-radius:4px}
 .steps i{height:16px;margin:12px -18px 10px 0;background:linear-gradient(90deg,var(--pink) 60%,transparent 0) 0 50%/20px 4px repeat-x;animation:flow 1s linear infinite}
-.steps li:last-child i{margin-right:0;background:none;animation:none;position:relative}
-.steps li:last-child i::before{content:"";position:absolute;left:0;top:0;border-block:8px solid transparent;border-left:14px solid var(--pink)}
+.steps li:last-child i{margin-right:0}
+.steps li:first-child i{position:relative;margin-left:14px}
+.steps li:first-child i::before{content:"";position:absolute;left:-14px;top:0;border-block:8px solid transparent;border-right:14px solid var(--pink)}
 .steps b{font-size:18px;line-height:1.25}
-.steps li:last-child b{font-size:24px}
-@keyframes flow{to{background-position:20px 50%}}
+.steps li:first-child b{font-size:24px}
+@keyframes flow{to{background-position:-20px 50%}}
 
 .key{margin:-16px auto 24px;color:var(--soft)}
 
